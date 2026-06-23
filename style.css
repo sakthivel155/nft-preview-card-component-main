@@ -1,0 +1,141 @@
+@font-face {
+  font-family: "Outfit";
+  src: url('./font/Outfit/static/Outfit-Regular.ttf');
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: hsl(217, 54%, 11%);
+  font-family: "Outfit",sans-serif;
+  font-size: 18px;
+  color: hsl(0, 0%, 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  max-width: 300px;
+  padding: 1.5rem;
+  border-radius: 10px;
+  background-color: hsl(216, 50%, 16%);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color:aqua;
+  border-radius: 15px;
+}
+.image .img{
+  display:block;
+  
+  width: 100%;
+  border-radius: 12px;
+}
+
+.image .img:hover{
+  opacity: 60%;
+  cursor: pointer;
+
+}
+.image:hover .view {
+  display: block;
+}
+
+.view {
+  display: none;
+  position: absolute;
+}
+
+.title h1{
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+.title h1:hover , .creator span:hover{
+  cursor: pointer;
+  color:aqua;
+}
+
+.description p{
+  font-size: .9rem;
+  color: hsl(215, 51%, 70%);
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+}
+
+.price-value img{
+  width: 10px;
+  }
+
+.price-value p{
+  font-size: .8rem;
+  font-weight: 600;
+  color: hsl(178, 100%, 50%);
+}
+
+.price-time{
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+}
+
+.price-time p{
+  font-size: 1rem;
+  color: hsl(215, 51%, 70%);
+  
+}
+
+.horizontal-rule{
+  height: 1px;
+  background-color: hsla(0, 0%, 50%, 0.293);
+}
+
+.creator {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 1rem;
+  
+}
+
+.creator-image img{
+  width: 32px;
+  height: 32px;
+  background-color: white;
+  padding: 1px;
+  border-radius: 50%;
+}
+.creator-name{
+  font-size: 1.050rem;
+  color:hsl(215, 51%, 70%);
+}
+
+.creator-name span{
+  color: white;
+}
